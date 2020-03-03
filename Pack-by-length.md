@@ -95,6 +95,6 @@ def sort_by_length(self):
 ![after-batch](https://postfiles.pstatic.net/MjAyMDAzMDRfMTQy/MDAxNTgzMjQ4OTEwNjYw.GN2ZPTrw5lF66grhnSWfbx3XNwgxejrbqWAE9VJrU50g.zwqbeLtBiYrcnb-heC3_eOVxUc4nCPUmUHtr8X9jRTMg.PNG.sooftware/KakaoTalk_20200303_184135714.png?type=w773)   
   
 적용 이전의 배치와 확연히 다른 모습을 보이는 것을 확인할 수 있다.  
-해당 배치에는 **2039 (PAD_TOKEN)**이 하나도 들어가 있지 않도록 배치되었다.  
+해당 배치에는 **2039 (PAD_TOKEN)** 이 하나도 들어가 있지 않도록 배치되었다.  
   
 PAD_TOKEN이 최소화되어 들어가므로, 디코딩 과정에서 학습 시간을 단축시킬 수 있을 것으로 보인다.  
