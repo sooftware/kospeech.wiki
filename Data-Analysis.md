@@ -39,7 +39,7 @@ for target in targets:
     target_lengths.append(len(target.split()))
 ```
   
-그리고 데이터 각각의 시퀀스 길이를 분석하기 위해 target_lengths라는 리스트에 해당 내용을 삽입합니다.  
+그리고 데이터 각각의 시퀀스 길이를 분석하기 위해 target_lengths라는 리스트에 각 데이터의 시퀀스 길이를 삽입합니다.  
   
 ```python
 import matplotlib.pyplot as plt
