@@ -85,7 +85,7 @@ PyTorch version : 1.4.0
 |Stride|10ms|
 | N_FFT | 400  |   
 | hop length | 160  |
-| n_mels | 80  |  
+| n_mels | 128  |  
 |window|hamming|  
 
   
