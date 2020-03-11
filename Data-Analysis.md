@@ -1,7 +1,6 @@
 # Data-Analysis
   
 학습 도중 계속 CUDA OOM (Out-Of-Memory) 에러가 발생하여 데이터 분석을 진행했습니다.  
-  
 먼저, 미리 저장해뒀던 target_dict pickle 파일을 로드하겠습니다.  
   
 ```python
