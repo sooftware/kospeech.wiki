@@ -91,7 +91,7 @@ PyTorch version : 1.4.0
   
 ### Training Result  
    
-Training Start Date: 2020/03/03  
+Training Start Date: 2020/03/11  
    
 |Epoch|train CRR (%)|valid CRR (%)|test CRR (%)|  
 |:-----:|:---------:|:--------:|:------:|    
