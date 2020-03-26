@@ -1,10 +1,10 @@
 ## Welcome to the Korean-Speech-Recognition wiki!
   
-* [Documentation](https://sooftware.github.io/Korean-Speech-Recognition/)  
-* [README](https://github.com/sooftware/Korean-Speech-Recognition/blob/master/README.md)  
-* [More Details](https://github.com/sooftware/Korean-Speech-Recognition/wiki/More-Details)  
-* [Preparation before Training](https://github.com/sooftware/Korean-Speech-Recognition/wiki/Preparation-before-Training)  
-* [Data-Analysis](https://github.com/sooftware/Korean-Speech-Recognition/wiki/Data-Analysis)
-* [Pack by length](https://github.com/sooftware/Korean-Speech-Recognition/wiki/Pack-by-length)   
-* [Ongoing Training](https://github.com/sooftware/Korean-Speech-Recognition/wiki/Ongoing-Training-(AI-Hub-Dataset-%233))  
-* [Kaldi zeroth](https://github.com/sooftware/Korean-Speech-Recognition/wiki/Kaldi-zeroth-data)  
+* \[2020/01/20] [README](https://github.com/sooftware/Korean-Speech-Recognition/blob/master/README.md)  
+* \[2020/02/12] [Preparation before Training](https://github.com/sooftware/Korean-Speech-Recognition/wiki/Preparation-before-Training) 
+* \[2020/02/24] [Documentation](https://sooftware.github.io/Korean-Speech-Recognition/)  
+* \[2020/02/24] [More Details](https://github.com/sooftware/Korean-Speech-Recognition/wiki/More-Details)   
+* \[2020/03/13] [Data-Analysis](https://github.com/sooftware/Korean-Speech-Recognition/wiki/Data-Analysis)
+* \[2020/03/15] [Pack by length](https://github.com/sooftware/Korean-Speech-Recognition/wiki/Pack-by-length)   
+* \[2020/03/24] [Ongoing Training](https://github.com/sooftware/Korean-Speech-Recognition/wiki/Ongoing-Training-(AI-Hub-Dataset-%233))  
+* \[2020/03/26] [Kaldi zeroth](https://github.com/sooftware/Korean-Speech-Recognition/wiki/Kaldi-zeroth-data)  
