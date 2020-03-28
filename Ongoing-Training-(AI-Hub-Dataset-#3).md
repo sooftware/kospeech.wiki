@@ -84,10 +84,10 @@ PyTorch version : 1.4.0
   
 ### Training Result  
    
-Training Start Date: 2020/03/22  
+Training Start Date: 2020/03/24  
    
-|Epoch|train CRR (%)|valid CRR (%)|test CRR (%)|  
+|Epoch|train CER (%)|valid CER (%)|test CER (%)|  
 |:-----:|:---------:|:--------:|:------:|    
-|0|-|-|-|    
+|0|40|43|-|    
 
 **CRR** : Character Recognition Rate
