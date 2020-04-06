@@ -84,7 +84,7 @@ PyTorch version : 1.4.0
   
 ### Training Result  
    
-Training Start Date: 2020/03/24  
+Training Start Date: 2020/04/04  
    
 |Epoch|train CER|valid CER|test CER|  
 |:-----:|:---------:|:--------:|:------:|    
