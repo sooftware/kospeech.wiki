@@ -51,11 +51,11 @@ ListenAttendSpell(
 |use_augment| flag indication whether to use spec-augmentation or not|True|  
 |use_pyramidal| flag indication whether to use pLSTM or not|False|  
 |pack_by_length|flag indication whether to pack batch by similar sequence lengths|True|  
-|augment_ratio|ratio of spec-augmentation applied data|1.0|   
+|augment_ratio|ratio of spec-augmentation applied data|0.5|   
 |listener_layer_size|number of listener`s RNN layer|5|  
 | speller_layer_size|number of speller`s RNN layer| 3|  
 | hidden_size| size of hidden state of RNN|256|
-| batch_size | mini-batch size|8|
+| batch_size | mini-batch size|6|
 | dropout          | dropout probability|0.5  |
 | teacher_forcing  | The probability that teacher forcing will be used|0.90|
 | lr               | learning rate|1e-4        |
@@ -88,6 +88,6 @@ Training Start Date: 2020/03/24
    
 |Epoch|train CER|valid CER|test CER|  
 |:-----:|:---------:|:--------:|:------:|    
-|0|0.60|0.57|-|    
+|0|0.61|0.55|-|    
 
 **CRR** : Character Recognition Rate
