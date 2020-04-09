@@ -88,6 +88,7 @@ Training Start Date: 2020/04/04
    
 |Epoch|train CER|valid CER|test CER|  
 |:-----:|:---------:|:--------:|:------:|    
-|0|0.61|0.55|-|    
+|0|0.61|0.55|-|   
+|1|0.41|0.52|-|    
 
 **CRR** : Character Recognition Rate
