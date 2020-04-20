@@ -48,15 +48,15 @@ ListenAttendSpell(
 | use_attention    | flag indication whether to use attention mechanism or not|True |     
 | use_label_smoothing    | flag indication whether to use label smoothing or not|True |   
 |input_reverse|flag indication whether to reverse input feature or not|True|   
-|use_augment| flag indication whether to use spec-augmentation or not|True|  
+|use_augment| flag indication whether to use spec-augmentation or not|False|  
 |use_pyramidal| flag indication whether to use pLSTM or not|False|  
-|augment_ratio|ratio of spec-augmentation applied data|0.5|   
+|augment_ratio|ratio of spec-augmentation applied data|0.0|   
 |listener_layer_size|number of listener`s RNN layer|5|  
 | speller_layer_size|number of speller`s RNN layer| 3|  
 | hidden_size| size of hidden state of RNN|256|
 | batch_size | mini-batch size|6|
 | dropout          | dropout probability|0.5  |
-| teacher_forcing  | The probability that teacher forcing will be used|0.90|
+| teacher_forcing  | The probability that teacher forcing will be used|Sched|
 | lr               | learning rate|1e-4        |
 
 
@@ -87,6 +87,6 @@ Training Start Date: 2020/04/10
    
 |Epoch|train CER|valid CER|test CER|  
 |:-----:|:---------:|:--------:|:------:|    
-|0|0.56|0.43|-|   
+|0|0.64|0.49|-|   
 
 **CRR** : Character Recognition Rate
