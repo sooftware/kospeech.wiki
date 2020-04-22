@@ -1,0 +1,1 @@
+[Click!](https://github.com/sooftware/End-to-End-Korean-Speech-Recognition/blob/master/experiment/del_silence.ipynb)
