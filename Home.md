@@ -8,4 +8,5 @@
 * \[2020/03/15] [Pack by length](https://github.com/sooftware/Korean-Speech-Recognition/wiki/Pack-by-length)   
 * \[2020/03/24] [Ongoing Training](https://github.com/sooftware/Korean-Speech-Recognition/wiki/Ongoing-Training-(AI-Hub-Dataset-%233))  
 * \[2020/03/26] [Kaldi zeroth](https://github.com/sooftware/Korean-Speech-Recognition/wiki/Kaldi-zeroth-data)  
-* \[2020/04/10] [AI Hub Dataset #4](https://github.com/sooftware/End-to-End-Korean-Speech-Recognition/wiki/AI-Hub-Dataset-%234)
+* \[2020/04/10] [AI Hub Dataset #4](https://github.com/sooftware/End-to-End-Korean-Speech-Recognition/wiki/AI-Hub-Dataset-%234)  
+* \[2020/04/23] [Experiment for delete silence](https://github.com/sooftware/End-to-End-Korean-Speech-Recognition/wiki/Experiment-for-delete-silence  )
