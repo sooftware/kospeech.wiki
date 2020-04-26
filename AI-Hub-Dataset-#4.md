@@ -73,20 +73,22 @@ PyTorch version : 1.4.0
   
 | Parameter| Use|    
 | -----|:-----:|     
-|Frame length|25ms|
+|Frame length|20ms|
 |Stride|10ms|
-| N_FFT | 400  |   
+| N_FFT | 320  |   
 | hop length | 160  |
 | n_mels | 80|  
-|window|hamming|  
+|window|hanning|  
 
   
 ### Training Result  
    
 Training Start Date: 2020/04/10  
    
-|Epoch|train CER|valid CER|test CER|  
-|:-----:|:---------:|:--------:|:------:|    
-|0|0.64|0.49|-|   
+|Epoch|test CER|
+|:-----:|:--------:|
+|0|0.40|-|    
+|1|0.31|-|  
+|2|0.27|-|  
 
 **CRR** : Character Recognition Rate
