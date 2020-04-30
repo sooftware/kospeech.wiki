@@ -94,4 +94,4 @@ Training Start Date: 2020/04/10
 |4|0.23|    
 |5|0.22|  
 
-**CRR** : Character Recognition Rate
+**CRR** : Character Error Rate
