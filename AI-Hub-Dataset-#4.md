@@ -54,8 +54,8 @@ ListenAttendSpell(
 |listener_layer_size|number of listener`s RNN layer|5|  
 | speller_layer_size|number of speller`s RNN layer| 3|  
 | hidden_size| size of hidden state of RNN|256|
-| batch_size | mini-batch size|6|
-| dropout          | dropout probability|0.5  |
+| batch_size | mini-batch size|8|
+| dropout          | dropout probability|0.3  |
 | teacher_forcing  | The probability that teacher forcing will be used|Sched|
 | lr               | learning rate|1e-4        |
 
