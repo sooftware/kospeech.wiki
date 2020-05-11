@@ -169,3 +169,5 @@ with open('./data/pickle/new_target_dict.bin', "wb") as f:
 ```
   
 위의 코드가 정상적으로 실행됐다면, 저희가 판단한 outlier를 제거한 Training Dataset이 완성되었습니다.  
+  
+![image](https://user-images.githubusercontent.com/42150335/81560546-945dad00-93cc-11ea-8949-eba0c7bee71b.png)
