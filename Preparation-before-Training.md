@@ -129,26 +129,28 @@ print(bracket_filter(test2))
 문자 단위로 특수 문자 및 노이즈 표기 필터링해주는 함수이다.  
 특수 문자를 아예 필터링 해버리면 문제가 되는 '#', '%'와 같은 문자를 확인하고, 문제가 되는 특수 문자는 해당 발음으로 바꿔주었다.  
 ```python
+import re
+
 test1 = "o/ 근데 칠십 퍼센트가 커 보이긴 하는데 이백 벌다 백 사십 벌면 빡셀걸? b/"
 test2 = "c# 배워봤어?"
 
 def special_filter(sentence):
-    SENTENCE_MARK = ['.', '?', ',', '!']
+    SENTENCE_MARK = ['?', '!']
     NOISE = ['o', 'n', 'u', 'b', 'l']
-    EXCEPT = ['/', '+', '*', '-', '@', '$', '^', '&', '[', ']', '=', ':', ';']
-    import re
+    EXCEPT = ['/', '+', '*', '-', '@', '$', '^', '&', '[', ']', '=', ':', ';', '.', ',']
+    
     new_sentence = str()
     for idx, ch in enumerate(sentence):
         if ch not in SENTENCE_MARK:
             # o/, n/ 등 처리
             if idx + 1 < len(sentence) and ch in NOISE and sentence[idx+1] == '/': 
                 continue 
-        if ch == '%': 
-            new_sentence += '퍼센트'
-        elif ch == '#': 
+
+        if ch == '#': 
             new_sentence += '샾'
         elif ch not in EXCEPT: 
             new_sentence += ch
+
     pattern = re.compile(r'\s\s+')
     new_sentence = re.sub(pattern, ' ', new_sentence.strip())
     return new_sentence
@@ -416,8 +418,14 @@ from tqdm import trange
 
 path = "G:/한국어 음성데이터/KaiSpeech/"
 train_full = False
-train_dict = dict()
-test_dict = dict()
+train_dict = {
+    'audio': [],
+    'label': []
+}
+test_dict = {
+    'audio': [],
+    'label': []
+}
 
 print('started...')
 for idx in trange(length = len(audio_paths)):
