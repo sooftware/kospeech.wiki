@@ -12,3 +12,4 @@
 * \[2020/04/23] [Experiment for delete silence](https://github.com/sooftware/End-to-End-Korean-Speech-Recognition/wiki/Experiment-for-delete-silence  )
 * \[2020/05/25] Release stable version of multi-headed (loc-aware / scaled dot) attneion.
 * \[2020/05/29] Release stable version of noise augmentation.
+* \[2020/05/29] Add comments of options.
