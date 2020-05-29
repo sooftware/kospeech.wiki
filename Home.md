@@ -10,3 +10,5 @@
 * \[2020/03/26] [Kaldi zeroth](https://github.com/sooftware/Korean-Speech-Recognition/wiki/Kaldi-zeroth-data)  
 * \[2020/04/10] [AI Hub Dataset #4](https://github.com/sooftware/End-to-End-Korean-Speech-Recognition/wiki/AI-Hub-Dataset-%234)  
 * \[2020/04/23] [Experiment for delete silence](https://github.com/sooftware/End-to-End-Korean-Speech-Recognition/wiki/Experiment-for-delete-silence  )
+* \[2020/05/25] Release stable version of multi-headed (location-aware / scaled dot-product) attneion.
+* \[2020/05/29] Release stable version of noise augmentation.
