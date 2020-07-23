@@ -221,7 +221,7 @@ for filenum in trange(1,TOTAL_NUM):
 
 # sort together Using zip
 label_freq, label_list = zip(*sorted(zip(label_freq, label_list), reverse=True))
-label = {'id':[], 'char':[], 'freq' :[]}
+label = {'id': [0, 1, 2], 'char': ['<pad>', '<sos>', '<eos>'], 'freq': [0, 0, 0]}
 for idx, (ch, freq) in enumerate(zip(label_list, label_freq)):
     label['id'].append(idx)
     label['char'].append(ch)
