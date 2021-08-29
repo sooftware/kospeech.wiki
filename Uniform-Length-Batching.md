@@ -1,4 +1,4 @@
-# Pack by length  
+# Uniform Length Batching
   
 2020-03-03
 
